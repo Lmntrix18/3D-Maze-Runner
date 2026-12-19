@@ -12,4 +12,6 @@ The project was built using Visual Studio, with the GLUT library.
 
 ## 🎮 Gameplay Screenshots
 
-<!-- Add your uploaded screenshots here -->
+![3D Maze Runner - Level 1](maze_lvl1.webp)
+
+![3D Maze Runner - Map Overview](maze_map_overview.webp)
